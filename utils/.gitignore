@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pkl
+*.db
+*.sqlite3
+*.jpg
+*.png
+*.mp4
+reports/
+screenshots/
+.env
+venv/
